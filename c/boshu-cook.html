@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja" style="--ji:#FFFFFF"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>デザイン確認</title>
+<style>
+:root{
+ --ji:#fff;      
+ --moji:#001D43;    
+ --usui:#01365E; 
+ --iro:#014086;     
+ --men:var(--ji);
+ --iro-moji:#fff;
+ --dai:"Hiragino Mincho ProN","Yu Mincho",serif; 
+ --hon:"Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+ --s1:5.6px;--s2:9px;--s3:14.6px;--s4:23.6px;--s5:38.1px;--s6:61.7px;--s7:99.8px;
+ --e:cubic-bezier(.22,.8,.3,1)}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+html{background:var(--ji);-webkit-text-size-adjust:100%}
+body{position:relative;min-height:100vh;min-height:100svh;overflow-x:hidden;background:var(--ji);color:var(--moji);font:400 var(--s3)/1.618 var(--hon);-webkit-tap-highlight-color:transparent}
+
+.rogo{position:absolute;z-index:3;left:var(--s4);top:var(--s4);height:var(--s5);display:flex;align-items:center;font:400 var(--s4)/1 var(--dai)}
+.rogo img{display:block;height:100%;width:auto;max-width:61.8vw;object-fit:contain;object-position:0 50%}
+.mochi{position:fixed;z-index:0;right:0;bottom:0;width:61.8vw;max-width:422.9px;pointer-events:none;color:var(--iro);opacity:.146}
+.mochi svg{display:block;width:100%;height:auto;transform-origin:50% 100%}
+main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;min-height:100vh;min-height:100svh;width:100%;max-width:763.2px;margin:auto;padding:var(--s7) var(--s4) var(--s6)}
+:focus-visible{outline:2px solid var(--iro);outline-offset:var(--s1)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+
+
+#y{position:absolute;left:0;right:0;top:50%;text-align:center;color:var(--usui);opacity:0;animation:koi 1s 1.618s forwards}
+form{width:100%;max-width:342.2px;margin:auto}
+form h1{font:400 var(--s4)/1.618 var(--dai);margin-bottom:var(--s5)}
+.ran{position:relative;display:block;margin-bottom:var(--s4);font-size:var(--s3)}
+.ran input{display:block;width:100%;height:49.9px;padding:0;border:0;border-bottom:1px solid var(--usui);border-radius:0;outline:0;background:none;color:inherit;font:18.5px var(--hon)}
+.ran::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--iro);transform:scaleX(0);transform-origin:0 50%;transition:transform 1s var(--e)}
+.ran:focus-within::after{transform:none}
+.kotei{display:flex;align-items:center;gap:var(--s2);min-height:44px;cursor:pointer}.kotei input{width:18px;height:18px;accent-color:var(--iro)}
+.hiraku{position:relative;overflow:hidden;width:100%;min-height:61.7px;margin-top:var(--s4);background:var(--iro);color:var(--iro-moji);transition:scale 1s var(--e),opacity 1s}
+.hiraku i{display:inline-block;margin-left:var(--s2);transition:translate 1.236s var(--e)}.hiraku:active{scale:.986;transition-duration:.146s}.hiraku:is(:hover,:active) i{translate:var(--s1)}
+.hiraku:disabled{opacity:.618;cursor:default}
+#m{min-height:var(--s5);margin-top:var(--s3);color:#A32020}
+.chui{display:block;font-size:var(--s3);color:var(--usui)}
+
+
+.ichiran{list-style:none;padding:0}
+.ichiran li{position:relative}
+.ichiran li::before,.ichiran li:last-child::after{content:"";position:absolute;left:0;right:0;height:1px;background:var(--iro);opacity:.382;transform-origin:0 50%}
+.ichiran li::before{top:0}.ichiran li:last-child::after{bottom:0}
+.ichiran a{position:relative;display:flex;align-items:baseline;gap:var(--s3);padding:var(--s4) 0;color:inherit;text-decoration:none;font:400 var(--s5)/1.618 var(--dai);-webkit-user-select:none;user-select:none}
+.ichiran a::before{content:"";position:absolute;inset:0 calc(var(--s4)*-1);background:var(--iro);opacity:0;transition:opacity 1.618s var(--e)}
+.ichiran a:active::before{opacity:.146;transition-duration:.146s}
+.ichiran a>*{position:relative}.ichiran b{font-weight:400;font-size:var(--s6);line-height:1;color:var(--iro)}
+.ichiran i{margin-left:auto;align-self:center;font:400 var(--s4)/1 var(--hon);color:var(--iro);transition:translate 1.236s var(--e)}
+.ichiran a:is(:hover,:active,:focus-visible) i{translate:var(--s1)}
+#deru{align-self:flex-start;min-height:49.9px;margin-top:var(--s5);padding:0;color:var(--usui);text-decoration:underline;text-underline-offset:var(--s1)}
+.men{position:fixed;inset:0;z-index:9;background:var(--men);pointer-events:none;transform:translateY(101%)}
+@media(min-width:768px){.rogo{left:var(--s5);top:var(--s5);height:var(--s6)}.ichiran a{padding:var(--s5) 0;font-size:var(--s6)}.ichiran b{font-size:var(--s7)}}
+
+
+@keyframes koi{from{opacity:0}to{opacity:1}}
+@keyframes sen{from{transform:scaleX(0)}}
+@keyframes agaru{from{opacity:0;translate:0 var(--s4)}}
+@keyframes ooi{to{transform:none}}
+@keyframes yura{50%{rotate:1.618deg;translate:0 calc(var(--s2)*-1)}}
+html{--k:1}html.mita{--k:.382}
+.rogo.deteru{animation:koi calc(1.618s*var(--k)) var(--e) backwards}
+form>*{animation:agaru 1s calc(.236s + var(--n,0)*.09s) var(--e) backwards}
+.mochi{animation:koi2 calc(2.618s*var(--k)) var(--e) backwards}@keyframes koi2{from{opacity:0}}
+.mochi svg{animation:yura 16.18s ease-in-out infinite}
+.ichiran li::before,.ichiran li:last-child::after{animation:sen calc(1.618s*var(--k)) calc((.236s + var(--n)*.146s)*var(--k)) var(--e) backwards}
+.ichiran a>*{animation:agaru calc(1.618s*var(--k)) calc((.618s + var(--n)*.236s)*var(--k)) var(--e) backwards}
+#deru{animation:koi 1s calc(1.618s*var(--k)) backwards}
+
+.susumu form{opacity:0;transition:opacity .618s}
+.erabu li:not(.kore),.erabu #deru,.erabu .mochi{opacity:0;transition:opacity .382s}
+.erabu .kore a::before{opacity:.146;transition-duration:.146s}
+.erabu .men{animation:ooi .618s .236s var(--e) forwards}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}#y{opacity:1}.erabu .men{display:none}}
+
+body{background:radial-gradient(ellipse at 94% 29%,#FFE8F7,transparent 34%),radial-gradient(ellipse at 72% 89%,#CADDF0,transparent 48%),#F2F7FC}
+.mochi{width:min(38.2vw,422.9px);bottom:3%;right:4%;opacity:.618}
+.ichiran a{font-family:Georgia,serif;letter-spacing:-.02em}
+.ichiran i{color:#036EB8}.hiraku{border-radius:99px}
+.mochi path{stroke-dasharray:1;animation:line 2.618s var(--e) backwards}
+@keyframes line{from{stroke-dashoffset:1}}
+@media(max-width:660px){.mochi{width:50vw}}
+@media(prefers-reduced-motion:reduce){.mochi path{animation:none}}
+</style></head><body>
+<p class="rogo" hidden>Design Review</p>
+<div class="mochi" aria-hidden="true" hidden><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" stroke="currentColor" fill="none" stroke-linecap="round"><path pathLength="1" d="M3 138C89 188 216 60 318 129M5 151Q61 175 161 131T313 137"/><path pathLength="1" stroke-width="1.6" d="M91 78q10-3 15-11Q123 39 158 37Q169 23 190 25Q180 32 179 40Q215 49 229 89Q241 84 256 93Q243 93 235 101Q234 112 222 120Q225 108 220 99Q197 70 163 73Q174 85 179 85Q160 89 146 76Q122 88 91 83Q85 81 91 78Z"/><circle cx="125" cy="64" r="2" fill="currentColor"/><circle cx="82" cy="52" r="6"/><circle cx="68" cy="27" r="3"/></svg></div>
+<p id="y">読み込んでいます</p>
+<main hidden><form><h1 style="--n:0">デザイン確認</h1>
+<label class="ran" style="--n:1">ID<input id="i" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="60" required></label>
+<label class="ran" style="--n:2">パスワード<input id="p" name="password" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="200" required></label>
+<label class="kotei" style="--n:3"><input type="checkbox" id="s">パスワードを表示する</label>
+<label class="kotei" style="--n:3"><input type="checkbox" id="k">この端末で30日間、入力をはぶく</label>
+<button class="hiraku" style="--n:4"><span>開く</span><i aria-hidden="true">→</i></button><p id="m" role="alert"></p><small class="chui" style="--n:5">チェックがなければ、2時間で閉まります。共用の端末ではチェックしないでください。</small></form></main>
+<noscript>JavaScript を有効にしてください。</noscript>
+<script>(async()=>{
+const O='../',$=s=>document.querySelector(s),f=$('form'),b=$('.hiraku'),bt=$('.hiraku span'),m=$('#m'),N='review-design-review-a7a5eb',E=new TextEncoder,U=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+let db=null;try{db=await new Promise((o,x)=>{const r=indexedDB.open(N,1);r.onupgradeneeded=()=>r.result.createObjectStore('k');r.onsuccess=()=>o(r.result);r.onerror=()=>x(r.error);setTimeout(x,3000)})}catch{}
+const box=(w,...a)=>new Promise((o,x)=>{if(!db)return o();const t=db.transaction('k',w==='get'?'readonly':'readwrite'),r=t.objectStore('k')[w](...a);t.oncomplete=()=>o(r.result);t.onabort=t.onerror=()=>x(t.error)}).catch(()=>{});
+const get=async n=>{const r=await fetch(n,{cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw Error('net');return r};
+const G=async(k,d)=>new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:d.slice(0,12)},k,d.slice(12)));
+const F='boshu-cook.bin',yomu=$('#y');
+const show=async(key,data)=>{const v=new TextDecoder().decode(await G(key,data));return ()=>{if(db)db.close();document.open();document.write(v);document.close()}};
+const form=()=>{document.documentElement.removeAttribute('style');yomu.hidden=true;for(const e of document.querySelectorAll('.rogo,.mochi,main'))e.hidden=false;$('.rogo').classList.add('deteru')};
+const old=await box('get','k');
+if(old){if(old.t>Date.now())try{const r=await get(F);(await show(old.key,new Uint8Array(await r.arrayBuffer())))();return}catch(e){if(e.name==='OperationError')await box('delete','k');else m.textContent='読み込めませんでした。通信を確かめて、開き直してください。'}else await box('delete','k')}
+form();
+$('#s').onchange=e=>$('#p').type=e.target.checked?'text':'password';
+f.onsubmit=async e=>{e.preventDefault();b.disabled=true;bt.textContent='確かめています…';m.textContent='';let go;
+ try{const kr=await get(O+'keys.json');if(!kr)throw Error('yet');const K=await kr.json(),d=new Uint8Array(await(await get(F)).arrayBuffer());
+  const id=$('#i').value.normalize('NFKC').trim().toLowerCase(),pw=$('#p').value.normalize('NFKC').trim();
+  const base=await crypto.subtle.importKey('raw',E.encode(id+'\n'+pw),'PBKDF2',false,['deriveKey']);
+  const w=await crypto.subtle.deriveKey({name:'PBKDF2',hash:'SHA-256',salt:U(K.salt),iterations:K.iter},base,{name:'AES-GCM',length:256},false,['unwrapKey']);
+  const z=U(K.key),key=await crypto.subtle.unwrapKey('raw',z.slice(12),w,{name:'AES-GCM',iv:z.slice(0,12)},'AES-GCM',false,['decrypt']);
+  go=await show(key,d);await box('put',{key,t:Date.now()+($('#k').checked?30*864e5:72e5)},'k')
+ }catch(e){m.textContent=e.message==='yet'?'まだ準備中です。':e.name==='OperationError'?'IDかパスワードが違います。':'読み込めませんでした。通信を確かめて、もう一度押してください。';b.disabled=false;bt.textContent='開く';return}
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){document.body.classList.add('susumu');await new Promise(o=>setTimeout(o,618))}
+ go()}
+})()</script></body></html>
